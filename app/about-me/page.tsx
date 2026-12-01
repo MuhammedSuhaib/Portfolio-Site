@@ -19,27 +19,22 @@ export default async function Timeline() {
             <section className="max-w-3xl text-center text-white mb-10">
                 <h1 className={`${merienda.className} text-5xl mb-4 text-white`}>About Me</h1>
                 <p className={`${montserrat.className} text-lg text-gray-300 leading-relaxed`}>
-                    I am a passionate self-learner and tech enthusiast with a growing interest in front-end
-                    development, and design. Over the past few years, I have dedicated myself to
-                    expanding my skill set through various courses and hands-on projects.
+                    I build intelligent systems and scalable DevOps-driven architectures.
+                    Specializing in Agentic AI, Python, and Next.js, I bridge the gap between complex logic and dynamic experiences.
                 </p>
                 <p className={`${montserrat.className} mt-4 text-lg text-gray-300 leading-relaxed`}>
-                    In 2025, I am working on a presentation titled
-                    <strong> &quot;Learn Computing in 0 Days&quot;</strong>, aimed at helping beginners understand basic
-                    computing concepts. Prior to that, I explored internet security and backdoors, which
-                    sparked my fascination with the digital landscape.
+                    Currently focused on <strong>Shortify AI</strong> — a production tool for automated video shorts that I am refining and preparing to pitch to testers.
+                    At the same time I enrolled in DigiSkills Cloud Computing to strengthen my infrastructure skills.
                 </p>
                 <p className={`${montserrat.className} mt-4 text-lg text-gray-300 leading-relaxed`}>
-                    My journey into tech began in 2023 when I took my first steps in web development
-                    (HTML, CSS, JavaScript) and enhanced my skills with tools like Photoshop and Canva.
-                    However, after diving into web development, I no longer focus on graphic design.
+                    My path started in 2023 with HTML, CSS and JavaScript. I moved fast beyond JAM stack into Python, agent SDKs, FastAPI, multi-agent systems, and full multi-stack products.
                 </p>
                 <p className={`${montserrat.className} mt-4 text-lg text-gray-300 leading-relaxed`}>
-                    I am now diving deeper into technologies like TypeScript, Next.js, and preparing to explore
-                    Agentic AI, Metaverse, and Cloud Computing. My journey is just beginning, and I&apos;m excited about
-                    where it will take me.
+                    Today I ship real AI tools, RAG systems, and serverless applications while continuing to level up in Cloud Computing.
+                    Let&apos;s build the future together.
                 </p>
             </section>
+
             <h2 className={`${merienda.className} text-5xl text-white`}>My Timeline</h2>
             {levels.map((item, index) => (
                 <div key={index} className="flex flex-col items-center py-5">
