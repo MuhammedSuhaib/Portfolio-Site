@@ -23,7 +23,7 @@ export default async function Timeline() {
                     Specializing in Agentic AI, Python, and Next.js, I bridge the gap between complex logic and dynamic experiences.
                 </p>
                 <p className={`${montserrat.className} mt-4 text-lg text-gray-300 leading-relaxed`}>
-                    Currently focused on <strong>Shortify AI</strong> — a production tool for automated video shorts that I am refining and preparing to pitch to testers.
+                    Currently focused on <a href="https://shortifye.netlify.app/" target="_blank" rel="noopener noreferrer" className="underline hover:text-white"><strong>Shortify AI</strong></a> — a production tool for automated video shorts that I am refining and preparing to pitch to testers.
                     At the same time I enrolled in DigiSkills Cloud Computing to strengthen my infrastructure skills.
                 </p>
                 <p className={`${montserrat.className} mt-4 text-lg text-gray-300 leading-relaxed`}>
