@@ -1,5 +1,6 @@
 // npm i prettier-plugin-tailwindcss@latest
 
+import { Suspense } from "react";
 import Pic from "../components/Pic";
 import Main from "../components/Hero";
 import Technologies from "@/components/Technologies";
@@ -16,7 +17,9 @@ export default function Home() {
         <Technologies />
       </section>
       <section id="projects">
-        <Projects />
+        <Suspense fallback={<div className="py-20 text-center text-white">Loading projects...</div>}>
+          <Projects />
+        </Suspense>
       </section>
       <section className="w-full text-center py-10">
         <p className="text-white text-lg mb-3">Click here for:</p>
@@ -41,4 +44,4 @@ export default function Home() {
       </section>
     </>
   );
-} 
+}
